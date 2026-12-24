@@ -1,10 +1,9 @@
 # ProofPrint
 
-## Current source evidence — 2026-12-20
+**Compare owner-approved material and preserve a clearer evidence trail.**
 
-**Application-code commit:** `32d82b28d46aca763fd031f2c513a20a0bd4487f`; its ProofPrint verification workflow passed.
+ProofPrint reports exact file identity and coarse text similarity so owners can identify possible reuse for further review.
 
-This is a small offline authorship-evidence utility for owner-approved bytes. Its current scope is SHA-256 fingerprinting and coarse UTF-8 token-set similarity. It does not scrape, persist, establish authorship, determine infringement, or provide a legal verdict. This repository is a fork of the JussAndCo organization repository; neither source tests nor a public hostname establish a hosted production service.
+**Availability:** offline utility. It does not scrape, store material, prove authorship, detect every remix, determine infringement or provide legal conclusions. Preserve dated provenance separately. Forked from the JussAndCo organization repository; no hosted service is verified.
 
-
-Offline authorship evidence and potential reuse comparison engine for owner-approved bytes. `fingerprint` computes SHA-256; `compare` reports exact byte identity and UTF-8 token-set Jaccard similarity. No network, persistence, scraping, authority or infringement verdict. Similarity is a coarse lead and does not detect all remixes. Preserve dated provenance and legal records separately. Run `python3 -m unittest -v test_proofprint`.
+[License](LICENSE) · Copyright © 2026 Juss & Co, to the extent of its ownership. Existing grants and third-party terms remain effective.
